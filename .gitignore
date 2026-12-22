@@ -1,0 +1,13 @@
+# Identifiants de la base en ligne : ne jamais publier
+config/database.prod.php
+
+# Sauvegardes et archives
+*.tar.gz
+*.zip
+_backup*
+
+# Fichiers système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
